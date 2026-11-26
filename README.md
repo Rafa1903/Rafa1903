@@ -4,17 +4,17 @@
 Sou estudante de Ciência da Computação no Unipê, interessado em infraestrutura em nuvem e Cloud Ops. Atualmente, estou desenvolvendo meus conhecimentos em Azure, Linux e ferramentas de tecnologia.
 
 ## Atualmente estudando:
-- **Cloud Ops**.
-- **Microsoft Azure**.
-- **Linux**.
-- **Markdown**.
+- **Cloud Ops**
+- **Microsoft Azure**
+- **Linux**
+- **Markdown**
 
-## Conhecimentos já adiquiridos:
-- **Python**.
-- **Git e Github**.
+## Conhecimentos já adquiridos:
+- **Python**
+- **Git e GitHub**
 - **HTML**
 - **CSS**
-- Básico de **JavaScript**.
+- **JavaScript** básico
 
 ## Projetos Relevantes:
 - Projeto Cloud Ops: https://github.com/Rafa1903/Projeto-Cloud-Ops
